@@ -1,3 +1,5 @@
+![_DSF9752__](https://user-images.githubusercontent.com/57218009/70706081-87317a80-1cd5-11ea-94ee-319fdea6931b.jpg)
+
 Today we are running from one side to the other, there is information that enters us everywhere. Stress and tension become harmful to health.
 
 Why not stand up and be aware of the moment? Why not know ourselves? And listen to us?
